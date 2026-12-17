@@ -1,0 +1,5 @@
+[
+  {"customer_id": "ACCT-101", "tenure_months": 48, "monthly_charges": 79.0, "support_tickets_90d": 0, "usage_decline_pct": -5.0, "contract_annual": 1, "autopay_enabled": 1},
+  {"customer_id": "ACCT-102", "tenure_months": 14, "monthly_charges": 115.0, "support_tickets_90d": 2, "usage_decline_pct": 18.0, "contract_annual": 0, "autopay_enabled": 1},
+  {"customer_id": "ACCT-103", "tenure_months": 3, "monthly_charges": 189.0, "support_tickets_90d": 5, "usage_decline_pct": 45.0, "contract_annual": 0, "autopay_enabled": 0}
+]
